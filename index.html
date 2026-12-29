@@ -1,7 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="google-site-verification" content="LWcn1Ug_kINfokMr_UL731v79X7XhvTBYN8b9K82fgE" />
   <meta charset="UTF-8" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=c1c88f20-4028-49c6-b642-42a62d2587f6
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mini Shopify Platform — Admin & Storefront</title>
   <style>
@@ -14300,7 +14304,428 @@
           </div>
         </div>
       </section>
+      <!-- Portfolio Section: Websites I've Built -->
+<style>
+  /* Light Mode Variables */
+  .spnexa-portfolio-sec {
+    --sp-bg: #f8fafc;
+    --sp-bg-end: #ffffff;
+    --sp-card: #ffffff;
+    --sp-border: #e2e8f0;
+    --sp-text: #0f172a;
+    --sp-muted: #64748b;
+    --sp-desc: #475569;
+    --sp-tag-bg: #eff6ff;
+    --sp-tag-text: #1d4ed8;
+    --sp-tag-border: #dbeafe;
+    --sp-ext-bg: #f1f5f9;
+    --sp-divider: #f1f5f9;
+    --sp-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+    --sp-shadow-hover: 0 22px 44px rgba(37, 99, 235, 0.14);
 
+    padding: 64px 18px;
+    background: linear-gradient(180deg, var(--sp-bg) 0%, var(--sp-bg-end) 100%);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow: hidden;
+    transition: background 0.35s ease;
+  }
+
+  /* Automatic Dark Mode Support */
+  body.dark .spnexa-portfolio-sec,
+  body.dark-mode .spnexa-portfolio-sec,
+  body[data-theme="dark"] .spnexa-portfolio-sec,
+  html.dark .spnexa-portfolio-sec,
+  html[data-theme="dark"] .spnexa-portfolio-sec,
+  .dark .spnexa-portfolio-sec,
+  .dark-mode .spnexa-portfolio-sec {
+    --sp-bg: #0b1120;
+    --sp-bg-end: #0f172a;
+    --sp-card: #111827;
+    --sp-border: #1f2937;
+    --sp-text: #f8fafc;
+    --sp-muted: #94a3b8;
+    --sp-desc: #cbd5e1;
+    --sp-tag-bg: rgba(59, 130, 246, 0.14);
+    --sp-tag-text: #60a5fa;
+    --sp-tag-border: rgba(59, 130, 246, 0.28);
+    --sp-ext-bg: #1e293b;
+    --sp-divider: #1f2937;
+    --sp-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    --sp-shadow-hover: 0 22px 48px rgba(59, 130, 246, 0.22);
+  }
+
+  .spnexa-portfolio-wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .spnexa-badge {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(37, 99, 235, 0.12);
+    color: #3b82f6;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    animation: spnexaReveal 0.6s ease both;
+  }
+  .spnexa-portfolio-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--sp-text);
+    margin: 0 0 8px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    animation: spnexaReveal 0.7s ease both;
+    transition: color 0.35s ease;
+  }
+  .spnexa-portfolio-sub {
+    font-size: 14.5px;
+    color: var(--sp-muted);
+    max-width: 560px;
+    margin: 0 auto 36px;
+    line-height: 1.6;
+    animation: spnexaReveal 0.8s ease both;
+    transition: color 0.35s ease;
+  }
+
+  .spnexa-portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    text-align: left;
+  }
+
+  /* Compact Card with Smooth Hover Lift & Glow */
+  .spnexa-p-card {
+    background: var(--sp-card);
+    border: 1px solid var(--sp-border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--sp-shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.35s ease,
+                border-color 0.35s ease,
+                background 0.35s ease;
+    animation: spnexaReveal 0.85s ease both;
+  }
+  .spnexa-p-card:nth-child(2) {
+    animation-delay: 0.14s;
+  }
+  .spnexa-p-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(59, 130, 246, 0.55);
+    box-shadow: var(--sp-shadow-hover);
+  }
+
+  /* PC Browser Mockup Bar */
+  .spnexa-browser-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #0f172a;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .spnexa-dots {
+    display: flex;
+    gap: 5px;
+  }
+  .spnexa-dots span {
+    width: 8.5px;
+    height: 8.5px;
+    border-radius: 50%;
+    display: block;
+  }
+  .spnexa-dot-r { background: #ef4444; }
+  .spnexa-dot-y { background: #f59e0b; }
+  .spnexa-dot-g { background: #22c55e; }
+  .spnexa-url-pill {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.09);
+    color: #cbd5e1;
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Auto-Scroll Full Website Preview on Hover */
+  .spnexa-p-thumb {
+    position: relative;
+    width: 100%;
+    height: 210px;
+    background: #0f172a;
+    overflow: hidden;
+    display: block;
+  }
+  .spnexa-p-thumb img {
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transform: translateY(0);
+    transition: transform 6.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+  }
+  .spnexa-p-card:hover .spnexa-p-thumb img {
+    transform: translateY(calc(-100% + 210px));
+  }
+  .spnexa-scroll-hint {
+    position: absolute;
+    bottom: 8px;
+    right: 10px;
+    background: rgba(15, 23, 42, 0.78);
+    color: #f8fafc;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+    opacity: 0.92;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+  }
+  .spnexa-p-card:hover .spnexa-scroll-hint {
+    opacity: 0;
+  }
+
+  /* Card Content */
+  .spnexa-p-body {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .spnexa-p-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+  }
+  .spnexa-p-name {
+    font-size: 18.5px;
+    font-weight: 700;
+    color: var(--sp-text);
+    margin: 0;
+    transition: color 0.35s ease;
+  }
+  .spnexa-p-ext {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: var(--sp-ext-bg);
+    color: #3b82f6;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  }
+  .spnexa-p-ext:hover {
+    background: #2563eb;
+    color: #ffffff;
+    transform: translate(2px, -2px);
+  }
+  .spnexa-p-tagline {
+    font-size: 12.5px;
+    color: var(--sp-muted);
+    font-style: italic;
+    margin: 0 0 11px;
+  }
+  .spnexa-p-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .spnexa-p-tag {
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--sp-tag-bg);
+    color: var(--sp-tag-text);
+    border: 1px solid var(--sp-tag-border);
+  }
+  .spnexa-p-desc {
+    font-size: 13.5px;
+    color: var(--sp-desc);
+    line-height: 1.55;
+    margin: 0 0 16px;
+    flex: 1;
+  }
+  .spnexa-p-footer {
+    border-top: 1px solid var(--sp-divider);
+    padding-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .spnexa-p-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #22c55e;
+    font-weight: 600;
+  }
+  .spnexa-pulse {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #22c55e;
+    animation: spnexaPulse 1.8s infinite;
+  }
+  .spnexa-p-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #3b82f6;
+    text-decoration: none;
+    transition: gap 0.25s ease, color 0.25s ease;
+  }
+  .spnexa-p-btn:hover {
+    gap: 9px;
+    color: #2563eb;
+  }
+  .spnexa-cta-note {
+    margin-top: 32px;
+    font-size: 14px;
+    color: var(--sp-desc);
+    font-weight: 500;
+    animation: spnexaReveal 1s ease both;
+  }
+
+  @keyframes spnexaReveal {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes spnexaPulse {
+    0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55); }
+    70% { box-shadow: 0 0 0 7px rgba(34, 197, 94, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+  }
+</style>
+
+<section class="spnexa-portfolio-sec" id="portfolio">
+  <div class="spnexa-portfolio-wrap">
+    <span class="spnexa-badge">MY PORTFOLIO</span>
+    <h2 class="spnexa-portfolio-title">Websites I've Built</h2>
+    <p class="spnexa-portfolio-sub">
+      I design and develop custom e-commerce storefronts and modern business websites. Hover over any preview to scroll through the full site.
+    </p>
+
+    <div class="spnexa-portfolio-grid">
+      <!-- Card 1: Dhanalakshmi Creation -->
+      <div class="spnexa-p-card">
+        <div class="spnexa-browser-bar">
+          <div class="spnexa-dots">
+            <span class="spnexa-dot-r"></span>
+            <span class="spnexa-dot-y"></span>
+            <span class="spnexa-dot-g"></span>
+          </div>
+          <div class="spnexa-url-pill">https://dhanalakshmicreation.com</div>
+        </div>
+        <a class="spnexa-p-thumb" href="https://dhanalakshmicreation.com/" target="_blank" rel="noopener">
+          <img
+            src="https://image.thum.io/get/width/1200/fullpage/noanimate/https://dhanalakshmicreation.com/"
+            alt="Dhanalakshmi Creation Full Website Preview"
+            loading="lazy"
+          />
+          <span class="spnexa-scroll-hint">Hover to scroll ↓</span>
+        </a>
+        <div class="spnexa-p-body">
+          <div class="spnexa-p-header">
+            <h3 class="spnexa-p-name">Dhanalakshmi Creation</h3>
+            <a class="spnexa-p-ext" href="https://dhanalakshmicreation.com/" target="_blank" rel="noopener" title="Open live website">↗</a>
+          </div>
+          <p class="spnexa-p-tagline">"Custom Ethnic &amp; Fashion Online Storefront"</p>
+          <div class="spnexa-p-tags">
+            <span class="spnexa-p-tag">E-Commerce</span>
+            <span class="spnexa-p-tag">Fashion Store</span>
+            <span class="spnexa-p-tag">Desktop &amp; Mobile</span>
+          </div>
+          <p class="spnexa-p-desc">
+            A custom-built online shopping storefront featuring a clean product showcase, seamless browsing experience, and direct customer checkout.
+          </p>
+          <div class="spnexa-p-footer">
+            <span class="spnexa-p-status"><span class="spnexa-pulse"></span> Live Website</span>
+            <a class="spnexa-p-btn" href="https://dhanalakshmicreation.com/" target="_blank" rel="noopener">
+              Visit Live Store →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Apnexa -->
+      <div class="spnexa-p-card">
+        <div class="spnexa-browser-bar">
+          <div class="spnexa-dots">
+            <span class="spnexa-dot-r"></span>
+            <span class="spnexa-dot-y"></span>
+            <span class="spnexa-dot-g"></span>
+          </div>
+          <div class="spnexa-url-pill">https://apnexa.netlify.app</div>
+        </div>
+        <a class="spnexa-p-thumb" href="https://apnexa.netlify.app/" target="_blank" rel="noopener">
+          <img
+            src="https://image.thum.io/get/width/1200/fullpage/noanimate/https://apnexa.netlify.app/"
+            alt="Apnexa Full Website Preview"
+            loading="lazy"
+          />
+          <span class="spnexa-scroll-hint">Hover to scroll ↓</span>
+        </a>
+        <div class="spnexa-p-body">
+          <div class="spnexa-p-header">
+            <h3 class="spnexa-p-name">Apnexa</h3>
+            <a class="spnexa-p-ext" href="https://apnexa.netlify.app/" target="_blank" rel="noopener" title="Open live website">↗</a>
+          </div>
+          <p class="spnexa-p-tagline">"Modern Business &amp; Web Platform"</p>
+          <div class="spnexa-p-tags">
+            <span class="spnexa-p-tag">Web App</span>
+            <span class="spnexa-p-tag">Modern UI</span>
+            <span class="spnexa-p-tag">Responsive</span>
+          </div>
+          <p class="spnexa-p-desc">
+            A fast, responsive web platform crafted with a modern interface, smooth navigation, and high-performance desktop and mobile layouts.
+          </p>
+          <div class="spnexa-p-footer">
+            <span class="spnexa-p-status"><span class="spnexa-pulse"></span> Live Website</span>
+            <a class="spnexa-p-btn" href="https://apnexa.netlify.app/" target="_blank" rel="noopener">
+              Visit Live Site →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="spnexa-cta-note">
+      Need a custom website for your brand or business? I can design and build a complete website tailored to your needs.
+    </p>
+  </div>
+</section>
+
+<!-- End Portfolio Section -->
       <!-- Testimonials -->
       <section class="spl-sec-wrap" id="spl-reviews-sec">
         <h2 class="spl-sec-title">Trusted by growing Indian brands</h2>
@@ -17495,6 +17920,67 @@ setInterval(() => {
     }
   })();
 </script>
+<!-- Live Flowing Graph Animation -->
+<style>
+  @keyframes spnexaLineFlow {
+    0% {
+      stroke-dashoffset: 400;
+    }
+    100% {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes spnexaWaveGlow {
+    0%, 100% {
+      filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.45));
+      opacity: 0.9;
+    }
+    50% {
+      filter: drop-shadow(0 0 12px rgba(96, 165, 250, 0.95));
+      opacity: 1;
+    }
+  }
+  .spnexa-live-chart-line {
+    stroke-dasharray: 26 8;
+    animation: spnexaLineFlow 4s linear infinite, spnexaWaveGlow 2.4s ease-in-out infinite;
+  }
+  .spnexa-live-chart-line-2 {
+    stroke-dasharray: 20 10;
+    animation: spnexaLineFlow 5.5s linear infinite reverse, spnexaWaveGlow 3s ease-in-out infinite;
+  }
+</style>
+
+<script>
+  (function () {
+    function startLiveGraph() {
+      // Find the card containing "Store views & orders"
+      const els = Array.from(document.querySelectorAll("div, h1, h2, h3, h4, p, span"));
+      const label = els.find(el => el.children.length === 0 && /store views\s*&\s*orders/i.test(el.textContent));
+      if (!label) return;
+
+      const card = label.closest("div") || document;
+      const svgs = card.querySelectorAll("svg");
+      const targetSvg = svgs.length ? svgs[0] : (label.parentElement && label.parentElement.querySelector("svg"));
+      if (!targetSvg) return;
+
+      const paths = targetSvg.querySelectorAll("path, polyline");
+      paths.forEach((p, idx) => {
+        const stroke = p.getAttribute("stroke");
+        if (stroke && stroke !== "none") {
+          p.classList.add(idx % 2 === 0 ? "spnexa-live-chart-line" : "spnexa-live-chart-line-2");
+        }
+      });
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", startLiveGraph);
+    } else {
+      startLiveGraph();
+    }
+    setTimeout(startLiveGraph, 800);
+  })();
+</script>
+<!-- End Live Flowing Graph Animation -->
 <!-- ===== END "STORE FROM A CONVERSATION" AI BANNER ===== -->
  <!-- ===== ANIMATIONS FOR "APNEXA BUILDER FROM A CONVERSATION" SECTION (PASTE BEFORE </body>) ===== -->
 <style>
@@ -18278,8 +18764,7 @@ setInterval(() => {
 <section class="founder-section">
   <div class="founder-container">
     <div class="founder-image-box">
-      <!-- YAHAN APNI PHOTO KA DIRECT LINK PASTE KAREIN -->
-      <img src="YAHAN_APNA_IMAGE_LINK_DAALEIN" alt="Prem Kumar - Founder of Spnexa Builder" class="founder-img">
+      <img src="prem.jpg" alt="Prem Kumar - Founder of Spnexa Builder" class="founder-img">
     </div>
     <div class="founder-content">
       <span class="founder-badge">Meet the Founder</span>
@@ -19439,5 +19924,77 @@ setInterval(() => {
     }
   });
 </script>
+<script>
+  (function () {
+    function isColorDark(color) {
+      if (!color || color === "transparent" || color === "rgba(0, 0, 0, 0)") return null;
+      const m = color.match(/\d+/g);
+      if (!m || m.length < 3) return null;
+      return (Number(m[0]) * 299 + Number(m[1]) * 587 + Number(m[2]) * 114) / 1000 < 130;
+    }
+
+    function syncPortfolioDark() {
+      const sec = document.getElementById("portfolio");
+      if (!sec) return;
+
+      const checkList = [
+        sec.parentElement,
+        document.getElementById("spl-reviews-sec"),
+        document.querySelector("header, nav"),
+        document.body,
+        document.documentElement
+      ];
+
+      let isDark = false;
+      for (const el of checkList) {
+        if (!el) continue;
+        const cls = (el.className || "").toString().toLowerCase();
+        const theme = (el.getAttribute && el.getAttribute("data-theme") || "").toLowerCase();
+        if (cls.includes("dark") || theme === "dark") {
+          isDark = true;
+          break;
+        }
+        const darkBg = isColorDark(window.getComputedStyle(el).backgroundColor);
+        if (darkBg === true) {
+          isDark = true;
+          break;
+        }
+      }
+
+      if (isDark) {
+        sec.style.background = "linear-gradient(180deg, #0b1120 0%, #0f172a 100%)";
+        sec.style.setProperty("--sp-bg", "#0b1120");
+        sec.style.setProperty("--sp-bg-end", "#0f172a");
+        sec.style.setProperty("--sp-card", "#111827");
+        sec.style.setProperty("--sp-border", "#1f2937");
+        sec.style.setProperty("--sp-text", "#f8fafc");
+        sec.style.setProperty("--sp-muted", "#94a3b8");
+        sec.style.setProperty("--sp-desc", "#cbd5e1");
+        sec.style.setProperty("--sp-tag-bg", "rgba(59, 130, 246, 0.16)");
+        sec.style.setProperty("--sp-tag-text", "#60a5fa");
+        sec.style.setProperty("--sp-tag-border", "rgba(59, 130, 246, 0.3)");
+        sec.style.setProperty("--sp-ext-bg", "#1e293b");
+        sec.style.setProperty("--sp-divider", "#1f2937");
+        sec.style.setProperty("--sp-shadow", "0 12px 30px rgba(0, 0, 0, 0.5)");
+        sec.style.setProperty("--sp-shadow-hover", "0 22px 48px rgba(59, 130, 246, 0.25)");
+      } else {
+        sec.style.background = "";
+        [
+          "--sp-bg", "--sp-bg-end", "--sp-card", "--sp-border",
+          "--sp-text", "--sp-muted", "--sp-desc", "--sp-tag-bg",
+          "--sp-tag-text", "--sp-tag-border", "--sp-ext-bg",
+          "--sp-divider", "--sp-shadow", "--sp-shadow-hover"
+        ].forEach((v) => sec.style.removeProperty(v));
+      }
+    }
+
+    window.addEventListener("load", syncPortfolioDark);
+    document.addEventListener("click", () => {
+      setTimeout(syncPortfolioDark, 50);
+      setTimeout(syncPortfolioDark, 250);
+    });
+  })();
+</script>
 </body>
-</html>
+</html><script async src="/.netlify/scripts/ar" data-netlify-deploy-id="6b32a1b950a879844736b5dd" data-netlify-site-id="c1c88f20-4028-49c6-b642-42a62d2587f6" data-agent-runner-id="6b32a14904677e7d9e5ce6f2"></script>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="c1c88f20-4028-49c6-b642-42a62d2587f6" data-app-host="app.netlify.com" data-account-tier="free"></script>
